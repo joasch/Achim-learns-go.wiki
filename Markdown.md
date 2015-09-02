@@ -1,6 +1,6 @@
 #Markdown
 
-Textdateien mit Formmatierungselementen
+Textdateien mit Formatierungselementen
 
 [https://help.github.com/articles/github-flavored-markdown/](https://help.github.com/articles/github-flavored-markdown/)
 
