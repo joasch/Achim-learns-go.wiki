@@ -9,6 +9,6 @@ Markdown Dateien werden z.B. für diese **Readme.md **Datei verwendet.
 
 Nur im Wiki-Editor gibt es die Symbolleiste für die Textbearbeitung. Die Readme.md Datei muss man selbt anpassen.
 ###\#\#\#Header3
-**\*\*bold ****
-
-_\_italic\__
+**\*\*bold ****  
+_\_italic\__  
+space space Zeilenende == <\\br >
