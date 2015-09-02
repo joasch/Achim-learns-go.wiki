@@ -1,8 +1,3 @@
-#Markdown
+#Footer
 
-Textdateien mit Formmatierungselementen
-
-[https://help.github.com/articles/github-flavored-markdown/](https://help.github.com/articles/github-flavored-markdown/)
-
-Das ist eine Textdatei die direkt in HTML umgewandelt werden kann. Die Syntax ist in der Github speziellen Version nachzulesen.
-Markdown Dateien werden z.B. für diese **Readme.md **Datei verwendet.
+Uups.. Das ist die Fusszeile
