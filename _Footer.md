@@ -1,3 +1,3 @@
 #Footer
 
-Uups.. Das ist die Fusszeile
+Uups.. Das ist die Fusszeile des Wikis
