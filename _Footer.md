@@ -1,3 +1,2 @@
-#Footer
-
-Uups.. Das ist die Fusszeile des Wikis
+***
+_Wiki zu Achim-learns-GO_
