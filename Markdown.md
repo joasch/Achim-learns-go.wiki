@@ -8,6 +8,7 @@ Das ist eine Textdatei die direkt in HTML umgewandelt werden kann. Die Syntax is
 Markdown Dateien werden z.B. für diese **Readme.md **Datei verwendet.
 
 Nur im Wiki-Editor gibt es die Symbolleiste für die Textbearbeitung. Die Readme.md Datei muss man selbt anpassen.
-### Header3
-**bold**
-_italic_
+###\#\#\#Header3
+**\*\*bold ****
+
+_\_italic\__
